@@ -1,0 +1,28 @@
+{
+"terminal.integrated.lineHeight": 1.4,
+  "terminal.integrated.fontSize": 14,
+  "code-runner.executorMap": {
+    "python": "python3 -u",
+  },
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.lineHeight": 1.7,
+  "python.languageServer": "Pylance",
+  "python.analysis.typeEvaluation.strictDictionaryInference": true,
+  "python.analysis.typeEvaluation.strictListInference": true,
+  "python.analysis.generateWithTypeAnnotation": true,
+  "python.analysis.typeEvaluation.strictSetInference": true,
+"python.analysis.extraPaths": [],
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+  },
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.inlayHints.variableTypes": true,
+  "editor.inlayHints.enabled": "offUnlessPressed",
+  "editor.formatOnSave": true,
+  "editor.fontSize": 13,
+  "workbench.colorTheme": "GitHub Light Colorblind (Beta)",
+}
